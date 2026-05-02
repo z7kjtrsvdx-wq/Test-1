@@ -1,0 +1,24 @@
+{
+  "name": "ولفه | WOLFA",
+  "short_name": "ولفه",
+  "description": "منصة البث العربية الأولى",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#05080a",
+  "background_color": "#05080a",
+  "categories": ["entertainment", "video"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icons/icon.svg",     "sizes": "any",      "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "بث مباشر", "url": "/live",    "description": "التحديات المباشرة" },
+    { "name": "للأطفال",  "url": "/kids",    "description": "منطقة الأطفال الآمنة" },
+    { "name": "بحث",      "url": "/search",  "description": "ابحث عن محتواك المفضل" }
+  ]
+}
